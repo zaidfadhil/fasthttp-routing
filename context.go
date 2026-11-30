@@ -126,7 +126,7 @@ func Serialize(data any) (bytes []byte, err error) {
 	return nil, nil
 }
 
-// Error sets response status code to the given value and sets response body
+// ErrorObject sets response status code to the given value and sets response body
 // to the given message.
 func (c *Context) ErrorObject(msg string, statusCode int) {
 	c.SetStatusCode(statusCode)
